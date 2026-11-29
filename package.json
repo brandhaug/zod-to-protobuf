@@ -40,6 +40,8 @@
 		"format": "oxfmt --write",
 		"prepare": "git config core.hooksPath .githooks",
 		"test": "bun test",
+		"test:changed": "bun test --changed",
+		"test:branch": "bun test --changed=origin/master",
 		"dead-code": "fallow dead-code --fail-on-regression",
 		"validate": "npm run lint && npm run typecheck && npm run test && npm run dead-code"
 	},
@@ -56,6 +58,9 @@
 	"peerDependencies": {
 		"zod": "^4.0.0"
 	},
+	"overrides": {
+		"zod@<4.6.6": "4.6.6"
+	},
 	"engines": {
 		"bun": ">=1.4.4"
 	},
@@ -66,8 +71,5 @@
 		"oxlint": "1.95.0",
 		"oxlint-tsgolint": "7.0.2008",
 		"typescript": "7.0.2"
-	},
-	"overrides": {
-		"zod@<4.6.6": "4.6.6"
 	}
 }
