@@ -29,6 +29,8 @@ bun install
 
 Tests run with **Bun's built-in runner** (`bun test`); filter with `bun test -t "test name"`.
 
+After a change, run `npm run test:changed` (tests affected by uncommitted edits). Before opening a PR, run `npm run test:branch` (affected versus `origin/master`). Run the full `npm test` once before finishing; CI always runs the full suite.
+
 Tests compare generated protobuf output strings against expected values. Always verify the full protobuf output matches expectations.
 
 ## Code Standards
