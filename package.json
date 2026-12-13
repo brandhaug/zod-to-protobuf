@@ -66,7 +66,7 @@
 	},
 	"packageManager": "bun@1.4.4",
 	"catalog": {
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"oxfmt": "0.82.0",
 		"oxlint": "1.97.0",
 		"oxlint-tsgolint": "7.0.2009",
