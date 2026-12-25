@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.10.15](https://github.com/brandhaug/zod-to-protobuf/compare/zod-to-protobuf-v2.10.14...zod-to-protobuf-v2.10.15) (2026-12-25)
+
+
+### Miscellaneous
+
+* **deps:** bump @types/node from 26.6.11 to 26.6.12 ([#112](https://github.com/brandhaug/zod-to-protobuf/issues/112)) ([cb06150](https://github.com/brandhaug/zod-to-protobuf/commit/cb061500fff4f2672792ebda09e042dd9941413e))
+* **deps:** bump @types/node from 26.6.6 to 26.6.10 ([#107](https://github.com/brandhaug/zod-to-protobuf/issues/107)) ([56b82d4](https://github.com/brandhaug/zod-to-protobuf/commit/56b82d4d136e13b0f1d5e9ec7c0c8f9322425aa1))
+* **deps:** bump all-patch-updates dependencies ([#109](https://github.com/brandhaug/zod-to-protobuf/issues/109)) ([fa7a35f](https://github.com/brandhaug/zod-to-protobuf/commit/fa7a35fd3729cbc4d8d83f47208ce0ead8241e4b))
+* **deps:** bump oxc dependencies ([#105](https://github.com/brandhaug/zod-to-protobuf/issues/105)) ([8466711](https://github.com/brandhaug/zod-to-protobuf/commit/8466711583ee10dfd7bcbb8fce110f7b51f9cf60))
+* **deps:** bump oxc dependencies ([#110](https://github.com/brandhaug/zod-to-protobuf/issues/110)) ([5f207ba](https://github.com/brandhaug/zod-to-protobuf/commit/5f207bafe68a815c7527796e648ca12332dbcb36))
+* **deps:** bump oxc dependencies ([#111](https://github.com/brandhaug/zod-to-protobuf/issues/111)) ([5960a68](https://github.com/brandhaug/zod-to-protobuf/commit/5960a68a175d23c499e9bda782b496746914a49d))
+* **deps:** bump oxc dependencies ([#113](https://github.com/brandhaug/zod-to-protobuf/issues/113)) ([008cf40](https://github.com/brandhaug/zod-to-protobuf/commit/008cf406bbe784e1ef11838ddb8daaae0151f429))
+* **deps:** bump oxc dependencies ([#116](https://github.com/brandhaug/zod-to-protobuf/issues/116)) ([87ae422](https://github.com/brandhaug/zod-to-protobuf/commit/87ae422d7939e26617d0c3ba6f385ee2e88e76ac))
+* **deps:** bump oxlint-tsgolint from 7.0.2009 to 7.1.2000 ([#114](https://github.com/brandhaug/zod-to-protobuf/issues/114)) ([80a0c69](https://github.com/brandhaug/zod-to-protobuf/commit/80a0c699099cbc569de5742983df3d50fff10909))
+* **deps:** bump typescript from 7.0.2 to 7.1.2 ([#115](https://github.com/brandhaug/zod-to-protobuf/issues/115)) ([a4ff5eb](https://github.com/brandhaug/zod-to-protobuf/commit/a4ff5ebadbc8a71df5ac0dbc4a565832690d3e65))
+* **test:** run only affected tests with --changed ([#108](https://github.com/brandhaug/zod-to-protobuf/issues/108)) ([cde67c5](https://github.com/brandhaug/zod-to-protobuf/commit/cde67c5c03cfd92f0e51d7b7c45494e771b7ac46))
+
 ## [2.10.14](https://github.com/brandhaug/zod-to-protobuf/compare/zod-to-protobuf-v2.10.13...zod-to-protobuf-v2.10.14) (2026-11-24)
 
 
